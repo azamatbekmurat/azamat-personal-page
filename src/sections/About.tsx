@@ -1,8 +1,8 @@
 import React from "react";
+import { SectionTitle } from "../components/SectionTitle";
 import { SUMMARY } from "../data/summary";
 import { GITHUB, LINKEDIN, PERSONAL_SITE } from "../data/site";
 import { Github, Linkedin } from "lucide-react";
-import { SectionTitle } from "../components/SectionTitle";
 
 export function About() {
   const paragraphs = String(SUMMARY ?? "")
