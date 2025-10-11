@@ -1,7 +1,7 @@
 import React from "react";
 import { SectionTitle } from "../components/SectionTitle";
 import { SUMMARY } from "../data/summary";
-import { GITHUB, LINKEDIN, PERSONAL_SITE } from "../data/site";
+import { GITHUB, LINKEDIN } from "../data/site";
 import { Github, Linkedin } from "lucide-react";
 
 export function About() {
@@ -26,15 +26,17 @@ export function About() {
               {[
                 "React",
                 "TypeScript",
-                "React Native",
                 ".NET/C#",
+                "Java",
+                "Spring Boot",
+                "Azure",
                 "Azure DevOps",
-                "SQL",
                 "CI/CD",
+                "Relational DBs (SQL Server, PostgreSQL)",
+                "NoSQL (Cosmos DB, MongoDB)",
+                "RabbitMQ"
               ].map((t) => (
-                <span key={t} className="badge">
-                  {t}
-                </span>
+                <span key={t} className="badge">{t}</span>
               ))}
             </div>
           </div>
@@ -49,7 +51,7 @@ export function About() {
                 rel="noreferrer"
                 className="link"
               >
-                <Github size={16} /> GitHub
+                <Github size={46} /> GitHub
               </a>
               <a
                 href={LINKEDIN}
@@ -57,15 +59,7 @@ export function About() {
                 rel="noreferrer"
                 className="link"
               >
-                <Linkedin size={16} /> LinkedIn
-              </a>
-              <a
-                href={PERSONAL_SITE}
-                target="_blank"
-                rel="noreferrer"
-                className="link"
-              >
-                Personal Site
+                <Linkedin size={46} /> LinkedIn
               </a>
             </div>
           </div>
