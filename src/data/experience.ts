@@ -14,7 +14,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       "Implemented MVVM-based view models and custom controls in WinUI 3 to standardize workflows and speed up common operations."
     ],
     stack: ["React", "Redux", "TypeScript", ".NET 8", "C#", "REST APIs", "Azure", "WinUI 3", "MVVM"],
-    logo: "https://logo.clearbit.com/quadrantresource.com"
+    logo: "https://logo.clearbit.com/microsoft.com"
   },
   {
     company: "Freelance",
