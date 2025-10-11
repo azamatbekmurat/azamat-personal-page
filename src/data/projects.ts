@@ -2,29 +2,29 @@ import type { ProjectItem } from "../types";
 
 export const PROJECTS: ProjectItem[] = [
   {
-    title: "Xbox Rewards Enhancements",
+    title: "Staying Site — Airbnb-Style Clone",
     description:
-      "Feature work and UX improvements for the Xbox Rewards app across platforms.",
+      "An Airbnb-inspired stays browser built in React with a clean, responsive listing grid and simple browsing flows.",
     image:
-      "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1600&auto=format&fit=crop",
-    href: "https://www.xbox.com",
-    tags: ["React Native", "TypeScript", "Mobile"],
+      "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fazamat-staying-site-clone.netlify.app%2F?w=1200",
+    href: "https://azamat-staying-site-clone.netlify.app/",
+    tags: ["React", "CSS", "Netlify", "Firebase", "Responsive UI"]
   },
   {
-    title: "Data Governance Tools (Purview)",
+    title: "Redux Movie Explorer",
     description:
-      "Contributions to Unified Catalog and Data Map–driven workflows.",
+      "A React + TypeScript movie browser with Redux state, category carousels for Movies & TV Shows, and simple paging controls.",
     image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600&auto=format&fit=crop",
-    href: "https://learn.microsoft.com/purview/",
-    tags: ["C#", "Azure", "Governance"],
+      "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop",
+    href: "https://az-redux-movie-app.netlify.app/",
+    tags: ["React", "TypeScript", "Redux", "Routing", "Pagination",]
   },
   {
-    title: "TV Airtime Auction Platform",
-    description: "Uploading commercials and bidding for TV airtime at scale.",
+    title: "Entertainment Catalog (Movies, TV, Bookmarks)",
+    description: "A clean entertainment UI with tabs for Home, Movies, TV Series, and Bookmarks, featuring Trending and Recommended rails.",
     image:
-      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop",
-    href: "https://www.wideorbit.com/",
-    tags: ["React", "REST", "SQL"],
+      "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fazamat-movie.netlify.app%2F?w=1200",
+    href: "https://azamat-movie.netlify.app/",
+    tags: ["React", "TypeScript", "Search", "Bookmarks", "Responsive UI"],
   },
 ];
