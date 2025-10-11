@@ -32,7 +32,6 @@ export function Contact() {
               <a href={`mailto:${EMAIL}`} className="link muted">
                 Or copy my email: {EMAIL}
               </a>
-              <span className="sep">•</span>
               <a
                 href={LINKEDIN}
                 target="_blank"
