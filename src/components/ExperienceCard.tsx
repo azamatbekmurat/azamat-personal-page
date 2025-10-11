@@ -1,4 +1,3 @@
-import React from "react";
 import type { ExperienceItem } from "../types";
 
 export function ExperienceCard({ item }: { item: ExperienceItem }) {

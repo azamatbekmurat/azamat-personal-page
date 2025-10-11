@@ -1,4 +1,3 @@
-import React from "react";
 import type { ProjectItem } from "../types";
 
 export function ProjectTile({ item }: { item: ProjectItem }) {

@@ -1,4 +1,3 @@
-import React from "react";
 import { SectionTitle } from "../components/SectionTitle";
 import { SUMMARY } from "../data/summary";
 import { GITHUB, LINKEDIN } from "../data/site";
