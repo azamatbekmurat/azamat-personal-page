@@ -1,5 +1,3 @@
-import React from "react";
-
 export function Hero({ myImage }: { myImage: string }) {
   return (
     <section id="home" className="section">

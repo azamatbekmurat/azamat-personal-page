@@ -1,4 +1,3 @@
-import React from "react";
 import { SectionTitle } from "../components/SectionTitle";
 import { EMAIL, GITHUB, LINKEDIN } from "../data/site";
 import { Github, Linkedin, Mail } from "lucide-react";
