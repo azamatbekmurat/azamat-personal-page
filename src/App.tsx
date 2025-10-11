@@ -1,4 +1,3 @@
-import React from "react";
 import "./styles.css";
 import { Header } from "./components/layout/Header";
 import { MY_IMAGE } from "./data/site";
